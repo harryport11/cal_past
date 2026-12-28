@@ -12,7 +12,7 @@ GitHub Pages का लागि कुनै build, npm, database वा server
 4. Commit changes गर्नुहोस्।
 5. Settings > Pages > Source: Deploy from a branch > Branch: main (वा फाइल भएको branch), Folder: /(root), Save।
 6. Deployment पछि Settings > Pages मा देखाइएको HTTPS URL खोल्नुहोस्।
-   यस परियोजनाको URL: https://harryport11.github.io/cal_past/।
+   यस परियोजनाको URL: [https://harryport11.github.io/cal_past/](https://harryport11.github.io/cal_past/) ।
 
 आधिकारिक निर्देशन: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
 
